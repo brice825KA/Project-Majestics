@@ -11,6 +11,9 @@ all:	$(bin)
 $(bin):	api.sh
 		./api.sh
 
+exec:
+		uvicorn myapi:app --reload
+
 clean:
 		rm -f $(bin)
 
