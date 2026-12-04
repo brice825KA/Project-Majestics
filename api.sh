@@ -16,6 +16,3 @@ if ((RETURN != 0)); then
     python3 -m pip install fastapi
     pip install uvicorn
 fi
-
-cp main.py ApiMajestics
-chmod +x ApiMajestics
