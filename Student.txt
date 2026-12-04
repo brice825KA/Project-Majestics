@@ -1,0 +1,100 @@
+1;Manon Bonnet;51;Dijon;83
+2;Hugo Roux;57;Villeurbanne;72
+3;Mathieu François;54;Amiens;94
+4;Yanis Blanc;67;Brest;76
+5;Clément David;19;Villeurbanne;11
+6;Manon Fournier;25;Toulon;2
+7;Mathilde Blanc;62;Rennes;27
+8;Alice Bertrand;41;Metz;46
+9;Arthur Guérin;59;Lyon;93
+10;Éva Richard;54;Angers;38
+11;Gabriel André;28;Annecy;83
+12;Julia François;38;Paris;91
+13;Zoé Fontaine;48;Le Havre;12
+14;Alice Legrand;54;Grenoble;15
+15;Charlotte Guérin;67;Limoges;77
+16;Léo Vincent;52;Bordeaux;54
+17;Victoire Mercier;51;Dijon;4
+18;Victoire Roux;68;Nice;7
+19;Julia Boyer;61;Toulouse;92
+20;Margaux Lefèvre;49;Nice;62
+21;Maxime Dubois;59;Aix-en-Provence;59
+22;Mathilde Mercier;64;Metz;70
+23;Alexandre Chevalier;44;Le Mans;40
+24;Pierre Guérin;63;Grenoble;52
+25;Charlotte Lefebvre;37;Amiens;35
+26;Thomas Thomas;28;Saint-Denis;77
+27;Romain Boyer;50;Reims;26
+28;Alexandre Blanc;48;Dijon;99
+29;Léo Lefèvre;54;Le Mans;5
+30;Gabriel Bonnet;48;Metz;13
+31;Clément Guérin;35;Toulon;24
+32;Charlotte Mercier;23;Saint-Denis;35
+33;Léo Fontaine;25;Montpellier;96
+34;Mathieu Laurent;47;Metz;2
+35;Léa Martin;47;Nîmes;70
+36;Léa Garcia;31;Strasbourg;16
+37;Margaux Thomas;67;Angers;35
+38;Guillaume Lambert;28;Paris;41
+39;Guillaume Legrand;55;Brest;63
+40;Adrien Moreau;53;Strasbourg;61
+41;Sébastien Moreau;57;Annecy;89
+42;Océane Fournier;24;Le Havre;86
+43;Antoine Moreau;56;Lille;65
+44;Mathieu Rousseau;28;Dijon;26
+45;Arthur Martin;25;Saint-Étienne;10
+46;Emma Lambert;60;Reims;99
+47;Camille Bernard;51;Grenoble;42
+48;Mathilde Girard;47;Rennes;16
+49;Léo André;55;Villeurbanne;22
+50;Chloé Legrand;52;Montpellier;56
+51;Margaux Dupont;48;Villeurbanne;30
+52;Mathilde Robert;54;Saint-Étienne;5
+53;Julien Michel;21;Saint-Denis;70
+54;Emma Faure;67;Saint-Denis;25
+55;Anaïs Bernard;27;Saint-Denis;68
+56;Sarah Boyer;27;Nantes;85
+57;Inès Rousseau;36;Le Havre;69
+58;Mathieu Richard;43;Lille;24
+59;Louis Michel;35;Toulon;64
+60;Yanis Muller;37;Toulon;23
+61;Paul Boyer;49;Toulon;16
+62;Benjamin Boyer;36;Amiens;13
+63;Sarah Roux;19;Lyon;59
+64;Agathe Dupont;45;Angers;86
+65;Inès Bernard;41;Limoges;21
+66;Louis Chevalier;62;Nîmes;69
+67;Sarah Dubois;58;Aix-en-Provence;36
+68;Pierre François;65;Montpellier;73
+69;Gabriel François;36;Le Mans;72
+70;Enzo Durand;35;Toulouse;56
+71;Antoine Durand;62;Marseille;98
+72;Louis Michel;60;Saint-Denis;14
+73;Océane Bonnet;36;Nîmes;9
+74;Gabriel Bonnet;29;Bordeaux;33
+75;Lucas Martin;45;Limoges;100
+76;Alexandre Muller;19;Marseille;13
+77;Jade Bernard;38;Toulouse;13
+78;Mathilde Chevalier;55;Metz;45
+79;Paul André;57;Saint-Denis;84
+80;Julia Garcia;21;Metz;52
+81;Paul Gauthier;32;Villeurbanne;60
+82;Charlotte Dubois;62;Reims;65
+83;Mathilde Bertrand;43;Lille;46
+84;Emma Lefèvre;20;Lille;89
+85;Éva Fournier;65;Brest;16
+86;Lina Muller;39;Nîmes;3
+87;Lucie Dupont;31;Angers;8
+88;Alexis Dubois;29;Villeurbanne;16
+89;Manon Thomas;27;Dijon;46
+90;Florian Girard;20;Le Havre;75
+91;Enzo Lambert;45;Saint-Étienne;49
+92;Jade Muller;61;Strasbourg;100
+93;Enzo Michel;53;Paris;85
+94;Julia Garnier;62;Angers;51
+95;Alexandre Laurent;33;Paris;3
+96;Louise Garnier;49;Le Havre;34
+97;Paul Moreau;59;Nîmes;12
+98;Inès Chevalier;21;Saint-Denis;66
+99;Alexandre Dupont;59;Dijon;97
+100;Romane Bonnet;22;Le Mans;2
