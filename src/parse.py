@@ -8,7 +8,7 @@ def parsing(filename: str | None) -> dict | None:
         if not eachline.strip():
             continue
         line = eachline.split(';')
-        parsing[line[0]] = {
+        parsing[int(line[0])] = {
             "name": line[1],
             "age": int(line[2]),
             "city": line[3],
